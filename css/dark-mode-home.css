@@ -28,11 +28,13 @@
     background-color: var(--bg-primary)
 }
 
+.dark-mode p,
 .dark-mode .topic-title,
 .dark-mode h1,
 .dark-mode h2,
 .dark-mode h3,
- .dark-mode h4{
+ .dark-mode h4,
+ .dark-mode h5{
     color: var(--font-primary) !important;
 }
 
