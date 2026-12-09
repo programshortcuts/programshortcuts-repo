@@ -5,10 +5,10 @@
 @import url('dark-mode-home.css');
 
 @import url('../pages/tutorials-page/css/tutorial-page.css');
-/* @import url('../pages/videos-page/css/videos-page.css'); */
-/* @import url('components/items-containers.css'); */
+@import url('../pages/videos-page/css/videos-page.css');
 /* components */
 @import url('components/videos-collections.css');
+@import url('components/items-containers.css');
 @import url('components/side-bar.css');
 @import url('components/drag-hide.css');
 

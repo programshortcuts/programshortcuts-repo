@@ -18,10 +18,11 @@
 }
 .videos-container {
     display: flex;
-    flex-grow: 1;
-    flex-basis: 50%;
-    width: 20%;
-    border: 1px solid white;
+    /* flex-grow: 1; */
+    flex-basis: min-content;
+    /* width: 20%; */
+    width: min-content;
+    border: 1px solid lime;
     align-items: flex-start;
     /* flex-direction: column; */
     justify-content: flex-start;
