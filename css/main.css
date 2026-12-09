@@ -4,6 +4,7 @@
 @import url('../pages/home-page/css-home/main-home.css');
 @import url('dark-mode-home.css');
 
+@import url('../pages/tutorials-page/css/tutorial-page.css');
 /* Shared layout and content appearance. */
 @import url('utilities/layout.css');
 @import url('utilities/colors.css');

@@ -4,7 +4,7 @@ export function letterNav({e}){
     if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || e.key.length !== 1 ||
         e.target.closest('input, textarea, select, [contenteditable]:not([contenteditable="false"])')) return;
     const key = e.key.toLowerCase();
-    const letteredEls = [...document.querySelectorAll('a, [id], i[id]')].filter(el => {
+    const letteredEls = [...document.querySelectorAll('a, [id], i[id],[data-nav-target]')].filter(el => {
         const rect = el.getBoundingClientRect();
         return (
             getComputedStyle(el).visibility !== 'hidden' &&

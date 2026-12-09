@@ -40,10 +40,10 @@ function initGlobalListener() {
         }
         
         const anchor = e.target.closest('a');
-        // if (!anchor || !sideBar.contains(anchor) || e.defaultPreed ||
-        //     e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey){} return;
-        // if ((anchor.target && anchor.target !== '_self')) return;
         if(anchor){
+            // if (!anchor || !sideBar.contains(anchor) || e.defaultPreed ||
+            //     e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey){} return;
+            // if ((anchor.target && anchor.target !== '_self')) return;
         const submenu = anchor.parentElement.querySelector(':scope > ul.sub-topic');
         if (submenu) {
             setSubmenuOpen(anchor, submenu, submenu.classList.contains('hide'));
@@ -55,7 +55,6 @@ function initGlobalListener() {
         }
             return
         }
-        return
     });
 
     if (!sideBar || !sideBarBtn) return;

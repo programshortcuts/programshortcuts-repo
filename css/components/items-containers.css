@@ -12,6 +12,7 @@
 .items-container > .videos-collection {
     display: flex;
     flex-direction: column;
+    border: 1px solid whitesmoke;
 }
 
 /* .item-container > .item, */
