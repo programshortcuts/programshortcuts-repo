@@ -1,0 +1,38 @@
+.short:active,.short:focus{
+    background-color: darkslateblue;
+}
+.shorts-container{
+    display: flex;
+    gap: 5%;
+}
+.short{
+    flex-basis: 40%;
+
+    border: 1px solid blue;
+    /* flex-grow: 1; */
+    min-height: 15vh;
+}
+.videos-collection{
+    display: flex;
+    flex-direction: column;
+}
+.videos-container {
+    display: flex;
+    flex-grow: 1;
+    flex-basis: 50%;
+    width: 20%;
+    border: 1px solid white;
+    align-items: flex-start;
+    /* flex-direction: column; */
+    justify-content: flex-start;
+}
+
+.videos-container a {
+    color: black;
+}
+
+.video-container {
+    flex-basis: 24%;
+    display: inline-block;
+
+}

@@ -16,21 +16,6 @@
 }
 
 /* .item-container > .item, */
-.videos-container {
-    display: flex;
-    flex-grow: 1;
-    align-items: flex-start;
-    flex-direction: column;
-    justify-content: flex-start;
-}
-.videos-container a {
-    color: black;
-}
-.video-container {
-    flex-basis: 24%;
-    display: inline-block;    
-    
-}
 
 .items-container img {
     max-width:  150px ;
