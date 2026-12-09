@@ -7,10 +7,12 @@
 }
 .short{
     flex-basis: 40%;
-
     border: 1px solid blue;
     /* flex-grow: 1; */
     min-height: 15vh;
+}
+.short img {
+    float: right
 }
 .videos-collection{
     display: flex;
