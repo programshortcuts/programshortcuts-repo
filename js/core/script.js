@@ -32,26 +32,38 @@ function initGlobalListener() {
         setSubmenuOpen(anchor, submenu, submenu.classList.contains('show'));
     });
 
-    sideBar?.addEventListener('click', event => {
-        const anchor = event.target.closest('a');
-        if (!anchor || !sideBar.contains(anchor) || event.defaultPrevented ||
-            event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-        if (anchor.hasAttribute('download') || (anchor.target && anchor.target !== '_self')) return;
-
+    sideBar?.addEventListener('click', e => {
+        console.log(e.target)
+        if(e.target == sideBar){
+            handleSidebar(sideBar)
+            return
+        }
+        
+        const anchor = e.target.closest('a');
+        // if (!anchor || !sideBar.contains(anchor) || e.defaultPreed ||
+        //     e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey){} return;
+        // if ((anchor.target && anchor.target !== '_self')) return;
+        if(anchor){
         const submenu = anchor.parentElement.querySelector(':scope > ul.sub-topic');
         if (submenu) {
             setSubmenuOpen(anchor, submenu, submenu.classList.contains('hide'));
         }
 
         if (isInternalPageLink(anchor)) {
-            event.preventDefault();
+            e.preventDefault();
             injectContent(anchor.href);
         }
+            return
+        }
+        return
     });
 
     if (!sideBar || !sideBarBtn) return;
     setSidebarHidden(sideBar, sideBar.classList.contains('hide') || sideBar.classList.contains('hidden'));
-    sideBarBtn.addEventListener('click', () => handleSidebar(sideBar));
+    sideBarBtn.addEventListener('click', e => {
+        handleSidebar(sideBar)
+
+    });
     // The existing control is an SVG, so supply the activation keys a button gets natively.
     sideBarBtn.addEventListener('keydown', event => {
         if (sideBarBtn.tagName.toLowerCase() === 'button') return;
