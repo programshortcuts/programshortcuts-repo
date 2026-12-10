@@ -1,6 +1,12 @@
 .page-wrapper > .main-content {
     /* transition: all 0.3s ease; */
 }
-.topics a:active,.topics>li a:focus{
-    background-color: darkslategray;
+.topics > li a:active,.topics>li a:focus{
+    background-color: rgb(46, 46, 88);
+    padding: 2% 1%;
+    transform: scale(1.2);
+    margin: 12% 0;
+    margin-left: 12%;
+    border: none;
+    outline: none;
 }
