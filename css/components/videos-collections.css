@@ -1,3 +1,5 @@
+
+.vid:active,.vid:focus,
 .short:active,.short:focus{
     background-color: darkslateblue;
 }
@@ -5,12 +7,14 @@
     display: flex;
     gap: 5%;
 }
+.vid,
 .short{
     flex-basis: 40%;
     border: 1px solid blue;
     /* flex-grow: 1; */
     min-height: 15vh;
 }
+.vid,
 .short img {
     float: right
 }
