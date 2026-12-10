@@ -13,6 +13,7 @@
 @import url('components/drag-hide.css');
 
 /* Shared layout and content appearance. */
+@import url('utilities/effects.css');
 @import url('utilities/layout.css');
 @import url('utilities/colors.css');
 @import url('utilities/spacing.css');

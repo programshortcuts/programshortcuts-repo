@@ -1,3 +1,6 @@
 .page-wrapper > .main-content {
     /* transition: all 0.3s ease; */
 }
+.topics a:active,.topics>li a:focus{
+    background-color: darkslategray;
+}
