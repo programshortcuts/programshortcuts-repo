@@ -1,0 +1,8 @@
+{
+  "name": "pshorts-repo-hermes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
