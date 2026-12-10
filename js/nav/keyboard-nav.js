@@ -9,5 +9,10 @@ export function initKeyboardNav() {
     sideBarTopicsAs.forEach(anchor => {
         anchor.addEventListener('focus', () => scrollTo(0, 0));
     });
-    document.addEventListener('keydown', event => letterNav({ e: event }));
+    document.addEventListener('keydown', e => {
+        if(isNaN(e.key)){
+
+            letterNav({ e: e});
+        }
+    })
 }
